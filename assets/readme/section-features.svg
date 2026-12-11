@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 64" width="1100" height="64" role="img" aria-label="01 Five focused tools, zero clutter">
-  <rect width="1100" height="64" rx="12" fill="#14141F" stroke="#2A2A3D" stroke-width="1"/>
-  <rect x="16" y="18" width="38" height="28" rx="6" fill="#25005A" stroke="#7C3AED" stroke-opacity="0.6"/>
-  <text x="35" y="37" text-anchor="middle" fill="#EADDFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">01</text>
-  <text x="70" y="38" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">Five focused tools, zero clutter.</text>
-  <text x="1080" y="37" text-anchor="end" fill="#A1A1B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">FEATURES</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 72" width="1100" height="72" role="img" aria-label="01 Core AI &amp; Editing Tools">
+  <rect width="1100" height="72" rx="12" fill="#14141F" stroke="#2A2A3D" stroke-width="1"/>
+  <text x="28" y="44" fill="#22D3EE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">01</text>
+  <text x="64" y="44" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700">Five focused tools, one fast studio.</text>
+  <text x="1072" y="43" text-anchor="end" fill="#A1A1B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">10 free credits on sign-in</text>
 </svg>
