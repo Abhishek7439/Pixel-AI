@@ -1,0 +1,423 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billing &amp; Credits — Pixel AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'gradient-violet': '#7C3AED',
+        'gradient-blue': '#3B82F6',
+        'gradient-cyan': '#22D3EE',
+        'accent': '#F472B6',
+        'on-accent': '#0B0B14',
+        'surface': '#0B0B14',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#A1A1B5',
+        'surface-container-low': '#0F0F1A',
+        'surface-container': '#14141F',
+        'surface-container-high': '#1C1C2B',
+        'outline': '#2A2A3D',
+        'outline-variant': '#1E1E2E',
+        'success': '#22C55E',
+        'on-success': '#0B0B14',
+        'error': '#EF4444',
+        'on-error': '#0B0B14',
+        'warning': '#F59E0B',
+        'on-warning': '#0B0B14',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'float-bob': '4000ms',
+        'shimmer': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'float-bob': '0ms',
+        'shimmer': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'float-bob': 'ease-in-out',
+        'shimmer': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>
+    @keyframes shimmerGradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .animate-shimmer-num {
+      background-size: 200% auto;
+      animation: shimmerGradient 5s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-shimmer-num { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] bg-surface flex relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Ambient Background Glow -->
+    <div class="pointer-events-none fixed inset-0 overflow-hidden z-0" aria-hidden="true">
+      <div class="absolute -top-32 left-64 w-[480px] h-[480px] rounded-full bg-gradient-violet/15 blur-[130px]"></div>
+      <div class="absolute bottom-0 right-10 w-[420px] h-[420px] rounded-full bg-gradient-cyan/10 blur-[130px]"></div>
+    </div>
+
+    <!-- Left Sidebar (Shell Parity) -->
+    <aside class="w-64 shrink-0 min-h-[1024px] relative z-20 border-r border-on-surface/10 bg-surface-container-low/85 backdrop-blur-xl flex flex-col justify-between p-5" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-8">
+        <a href="../pixel-ai-landing/PixelAILanding.html" class="flex items-center gap-3 px-2">
+          <div class="w-9 h-9 rounded-md bg-gradient-to-br from-gradient-violet via-gradient-blue to-gradient-cyan p-[1.5px] shadow-[0_0_20px_-4px_rgba(124,58,237,0.7)]">
+            <div class="w-full h-full rounded-sm bg-surface-container flex items-center justify-center">
+              <i data-lucide="sparkles" class="w-4 h-4 text-gradient-cyan" stroke-width="1.5" aria-hidden="true"></i>
+            </div>
+          </div>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Pixel AI</span>
+        </a>
+
+        <nav aria-label="Dashboard navigation" class="flex flex-col gap-1.5">
+          <a href="../pixel-ai-dashboard/PixelAIDashboard.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0" stroke-width="1.5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+          </a>
+
+          <a href="../pixel-ai-library/PixelAILibrary.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            <i data-lucide="images" class="w-4 h-4 shrink-0" stroke-width="1.5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Library</span>
+          </a>
+
+          <a href="#" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md bg-gradient-to-r from-primary/25 via-primary/15 to-transparent border border-primary/50 text-on-surface shadow-[0_0_24px_-6px_rgba(124,58,237,0.65)]">
+            <i data-lucide="credit-card" class="w-4 h-4 text-gradient-cyan shrink-0" stroke-width="1.5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Billing</span>
+          </a>
+
+          <a href="#" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            <i data-lucide="user" class="w-4 h-4 shrink-0" stroke-width="1.5" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Profile</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-4 border-t border-on-surface/10">
+        <a href="../pixel-ai-login/PixelAILogin.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:text-error hover:bg-surface-container transition-colors duration-state-change">
+          <i data-lucide="log-out" class="w-4 h-4 shrink-0" stroke-width="1.5" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Log out</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 relative z-10 flex flex-col">
+
+      <!-- Top Bar (Shell Parity) -->
+      <header class="h-20 border-b border-on-surface/10 bg-surface/75 backdrop-blur-xl px-8 flex items-center justify-between gap-6 sticky top-0 z-30">
+        <div>
+          <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Billing &amp; Credits</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Manage your credit balance, top-up packs, and Razorpay invoices</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container border border-on-surface/10 tabular-nums">
+            <i data-lucide="coins" class="w-4 h-4 text-warning" stroke-width="1.5" aria-hidden="true"></i>
+            <span id="header-credits" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">50 credits</span>
+          </div>
+
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVejBFaijccKQQ2hwFgyMdJwieJkFkZ0po-X2nvZLY-ls1SMZO7D_y2vUC4ljkPiV3nQ-Zjf_tH_dVuP-6GTjiFqsy_Al-8-ZXXNeot3e5DS_GcFbq2LCKo2PFy7-ao4zJIHQ3Ck2eWSwyCjKnh4Z6SEOa5KOzTqLiMfgoVEmVJMQE1Kyk1X5Q1dEpXvb9ocFjfcyZ9CXanmvL-dKa7x27qdBV7hcU6h5jXDAg2aXfchXFn9k" alt="Maya Lin" class="w-10 h-10 rounded-full object-cover border border-primary/50">
+        </div>
+      </header>
+
+      <main class="p-8 flex flex-col gap-10 max-w-6xl w-full mx-auto">
+
+        <!-- Top Credit Balance Hero Card with Circular Progress Ring -->
+        <section class="rounded-xl bg-surface-container/80 backdrop-blur-xl border border-primary/40 p-8 shadow-[0_0_50px_-14px_rgba(124,58,237,0.45)] flex items-center justify-between gap-8">
+          <div class="flex items-center gap-8">
+            <!-- Circular Progress Ring -->
+            <div class="relative w-32 h-32 shrink-0 flex items-center justify-center">
+              <svg class="w-32 h-32 -rotate-90" viewBox="0 0 120 120" aria-hidden="true">
+                <defs>
+                  <linearGradient id="ringGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#7C3AED"></stop>
+                    <stop offset="50%" stop-color="#3B82F6"></stop>
+                    <stop offset="100%" stop-color="#22D3EE"></stop>
+                  </linearGradient>
+                </defs>
+                <circle cx="60" cy="60" r="50" stroke="rgba(255,255,255,0.08)" stroke-width="10" fill="none"></circle>
+                <circle cx="60" cy="60" r="50" stroke="url(#ringGrad)" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="314" stroke-dashoffset="110"></circle>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center">
+                <span id="ring-credits" class="animate-shimmer-num font-headline text-headline-lg bg-gradient-to-r from-on-primary-container via-gradient-blue to-gradient-cyan bg-clip-text text-transparent tabular-nums">50</span>
+                <span class="font-label text-label-sm text-on-surface-variant">of 100</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <span class="self-start px-3 py-1 rounded-full bg-primary-container/80 border border-primary/40 font-label text-label-sm text-on-primary-container">Active Plan · Starter Pack</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Current Credit Balance</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-lg">Credits never expire on one-time packs. Top up anytime with UPI, Cards, or NetBanking via Razorpay.</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3 shrink-0">
+            <button id="demo-success-btn" type="button" class="px-4 py-2.5 rounded-md bg-surface-container-high border border-success/40 text-success font-label text-label-md hover:bg-surface-container">Preview Success</button>
+            <button id="demo-fail-btn" type="button" class="px-4 py-2.5 rounded-md bg-surface border border-error/50 text-on-surface font-label text-label-md hover:bg-surface-container">Preview Failure</button>
+          </div>
+        </section>
+
+        <!-- 4 Pricing Plan Cards (INR) -->
+        <section aria-labelledby="plans-heading" class="flex flex-col gap-4">
+          <h2 id="plans-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Credit Plans (INR)</h2>
+
+          <div class="grid grid-cols-4 gap-5 items-stretch">
+            <!-- Free -->
+            <article class="rounded-lg bg-surface-container/75 backdrop-blur-xl border border-on-surface/10 p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <h3 class="font-headline text-title-lg text-on-surface">Free</h3>
+                <p class="font-headline text-headline-lg text-on-surface tabular-nums">₹0</p>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums">10 credits on signup</p>
+                <ul class="flex flex-col gap-2 pt-3 border-t border-on-surface/10 font-body text-body-md text-on-surface-variant">
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-success shrink-0" stroke-width="1.5"></i><span>No watermark</span></li>
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-success shrink-0" stroke-width="1.5"></i><span>All 5 AI tools</span></li>
+                </ul>
+              </div>
+              <button type="button" disabled class="w-full py-3 rounded-md bg-surface-container-high border border-on-surface/10 text-on-surface-variant font-label text-label-lg cursor-not-allowed">Current Base</button>
+            </article>
+
+            <!-- Starter -->
+            <article class="rounded-lg bg-surface-container/75 backdrop-blur-xl border border-on-surface/10 p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <h3 class="font-headline text-title-lg text-on-surface">Starter</h3>
+                <p class="font-headline text-headline-lg text-on-surface tabular-nums">₹299</p>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums">99 credits · ₹3.02/credit</p>
+                <ul class="flex flex-col gap-2 pt-3 border-t border-on-surface/10 font-body text-body-md text-on-surface-variant">
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-success shrink-0" stroke-width="1.5"></i><span>HD PNG &amp; WebP</span></li>
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-success shrink-0" stroke-width="1.5"></i><span>Credits roll over</span></li>
+                </ul>
+              </div>
+              <button type="button" data-plan="Starter (99 credits)" data-amount="₹299" class="buy-btn w-full py-3 rounded-md bg-surface-container-high border border-primary/40 text-on-surface font-label text-label-lg hover:border-gradient-cyan/70 transition-colors duration-state-change">Buy Now</button>
+            </article>
+
+            <!-- Pro (Highlighted) -->
+            <article class="rounded-lg bg-surface-container/90 backdrop-blur-xl border-2 border-primary p-6 shadow-[0_0_45px_-8px_rgba(124,58,237,0.6)] flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <header class="flex items-center justify-between gap-2">
+                  <h3 class="font-headline text-title-lg text-on-surface">Pro</h3>
+                  <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Most Popular</span>
+                </header>
+                <p class="font-headline text-headline-lg text-on-surface tabular-nums">₹799</p>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums">299 credits · ₹2.67/credit</p>
+                <ul class="flex flex-col gap-2 pt-3 border-t border-on-surface/10 font-body text-body-md text-on-surface">
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-gradient-cyan shrink-0" stroke-width="1.5"></i><span>Batch 50 images</span></li>
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-gradient-cyan shrink-0" stroke-width="1.5"></i><span>Priority GPU queue</span></li>
+                </ul>
+              </div>
+              <button type="button" data-plan="Pro (299 credits)" data-amount="₹799" class="buy-btn w-full py-3 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 shadow-[0_0_24px_-4px_rgba(124,58,237,0.7)] font-label text-label-lg">Buy Now</button>
+            </article>
+
+            <!-- Business -->
+            <article class="rounded-lg bg-surface-container/75 backdrop-blur-xl border border-on-surface/10 p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <h3 class="font-headline text-title-lg text-on-surface">Business</h3>
+                <p class="font-headline text-headline-lg text-on-surface tabular-nums">₹1,999</p>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums">799 credits · ₹2.50/credit</p>
+                <ul class="flex flex-col gap-2 pt-3 border-t border-on-surface/10 font-body text-body-md text-on-surface-variant">
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-success shrink-0" stroke-width="1.5"></i><span>5 team seats &amp; API</span></li>
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-success shrink-0" stroke-width="1.5"></i><span>GST invoice included</span></li>
+                </ul>
+              </div>
+              <button type="button" data-plan="Business (799 credits)" data-amount="₹1,999" class="buy-btn w-full py-3 rounded-md bg-surface-container-high border border-primary/40 text-on-surface font-label text-label-lg hover:border-gradient-cyan/70 transition-colors duration-state-change">Buy Now</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- Payment History Table -->
+        <section aria-labelledby="history-heading" class="flex flex-col gap-4">
+          <h2 id="history-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Payment History</h2>
+
+          <div class="rounded-xl bg-surface-container/80 backdrop-blur-xl border border-on-surface/10 overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-on-surface/10 bg-surface-container-high/60">
+                  <th class="px-6 py-4 font-label text-label-md text-on-surface-variant">Date</th>
+                  <th class="px-6 py-4 font-label text-label-md text-on-surface-variant">Plan</th>
+                  <th class="px-6 py-4 font-label text-label-md text-on-surface-variant">Credits</th>
+                  <th class="px-6 py-4 font-label text-label-md text-on-surface-variant">Amount</th>
+                  <th class="px-6 py-4 font-label text-label-md text-on-surface-variant">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-on-surface/10 tabular-nums">
+                <tr>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">Dec 10, 2026</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">Starter Top-up</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">+50</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">₹199</td>
+                  <td class="px-6 py-4"><span class="px-3 py-1 rounded-full bg-success/15 border border-success/40 font-label text-label-sm text-success">Paid</span></td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">Nov 24, 2026</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">Pro Pack</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">+299</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">₹799</td>
+                  <td class="px-6 py-4"><span class="px-3 py-1 rounded-full bg-success/15 border border-success/40 font-label text-label-sm text-success">Paid</span></td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">Nov 03, 2026</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">Starter Pack</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">+99</td>
+                  <td class="px-6 py-4 font-body text-body-md text-on-surface">₹299</td>
+                  <td class="px-6 py-4"><span class="px-3 py-1 rounded-full bg-error text-on-error font-label text-label-sm">Failed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Razorpay Checkout / Success / Failure Modal -->
+    <div id="razorpay-modal" class="hidden fixed inset-0 z-50 bg-surface/75 backdrop-blur-md items-center justify-center p-4">
+      <div class="w-full max-w-md rounded-xl bg-surface-container/95 border border-primary/50 p-6 shadow-[0_0_60px_-10px_rgba(124,58,237,0.6)] flex flex-col gap-5">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-md bg-primary/20 border border-primary/40 flex items-center justify-center text-gradient-cyan">
+              <i data-lucide="shield-check" class="w-4 h-4" stroke-width="1.5"></i>
+            </div>
+            <span class="font-headline text-title-md text-on-surface">Razorpay Checkout</span>
+          </div>
+          <button id="close-rzp" type="button" aria-label="Close checkout" class="text-on-surface-variant hover:text-on-surface"><i data-lucide="x" class="w-5 h-5" stroke-width="1.5"></i></button>
+        </div>
+
+        <div class="rounded-lg bg-surface-container-high border border-on-surface/10 p-4 flex items-center justify-between">
+          <span id="rzp-plan" class="font-body text-body-md text-on-surface">Pro (299 credits)</span>
+          <span id="rzp-amount" class="font-headline text-title-lg text-on-surface tabular-nums">₹799</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button id="rzp-pay-success" type="button" class="flex-1 py-3 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 font-label text-label-lg">Pay via UPI / Card</button>
+          <button id="rzp-pay-fail" type="button" class="px-4 py-3 rounded-md bg-surface-container-high border border-error/40 text-error font-label text-label-md">Test Fail</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="hidden fixed inset-0 z-50 bg-surface/75 backdrop-blur-md items-center justify-center p-4">
+      <div class="w-full max-w-md rounded-xl bg-surface-container/95 border border-success/50 p-8 text-center shadow-[0_0_60px_-10px_rgba(34,197,94,0.45)] flex flex-col items-center gap-4 relative overflow-hidden">
+        <div class="w-14 h-14 rounded-full bg-success/15 border border-success/40 flex items-center justify-center text-success">
+          <i data-lucide="party-popper" class="w-7 h-7" stroke-width="1.5" aria-hidden="true"></i>
+        </div>
+        <h2 class="font-headline text-headline-md text-on-surface">50 credits added!</h2>
+        <p class="font-body text-body-md text-on-surface-variant">Your Razorpay payment succeeded and your new credits are ready to use immediately.</p>
+        <button id="close-success" type="button" class="mt-2 w-full py-3 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 font-label text-label-lg">Start Editing</button>
+      </div>
+    </div>
+
+    <!-- Failure Modal -->
+    <div id="failure-modal" class="hidden fixed inset-0 z-50 bg-surface/75 backdrop-blur-md items-center justify-center p-4">
+      <div class="w-full max-w-md rounded-xl bg-surface-container/95 border border-error/50 p-8 text-center shadow-[0_0_60px_-10px_rgba(239,68,68,0.45)] flex flex-col items-center gap-4">
+        <div class="w-14 h-14 rounded-full bg-error/15 border border-error/40 flex items-center justify-center text-error">
+          <i data-lucide="alert-circle" class="w-7 h-7" stroke-width="1.5" aria-hidden="true"></i>
+        </div>
+        <h2 class="font-headline text-headline-md text-on-surface">Payment could not be completed</h2>
+        <p class="font-body text-body-md text-on-surface-variant">Your bank declined the transaction or the UPI request timed out. No amount was charged.</p>
+        <div class="flex items-center gap-3 w-full mt-2">
+          <button id="close-fail" type="button" class="flex-1 py-3 rounded-md bg-surface-container-high border border-on-surface/15 text-on-surface font-label text-label-lg">Dismiss</button>
+          <button id="retry-fail" type="button" class="flex-1 py-3 rounded-md bg-error text-on-error font-label text-label-lg">Retry Payment</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const rzp = document.getElementById('razorpay-modal');
+      const succ = document.getElementById('success-modal');
+      const fail = document.getElementById('failure-modal');
+      const rzpPlan = document.getElementById('rzp-plan');
+      const rzpAmount = document.getElementById('rzp-amount');
+
+      const show = (el) => { if (el) { el.classList.remove('hidden'); el.classList.add('flex'); } };
+      const hide = (el) => { if (el) { el.classList.add('hidden'); el.classList.remove('flex'); } };
+
+      document.querySelectorAll('.buy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (rzpPlan) rzpPlan.textContent = btn.dataset.plan;
+          if (rzpAmount) rzpAmount.textContent = btn.dataset.amount;
+          show(rzp);
+        });
+      });
+
+      document.getElementById('close-rzp')?.addEventListener('click', () => hide(rzp));
+      document.getElementById('rzp-pay-success')?.addEventListener('click', () => { hide(rzp); show(succ); });
+      document.getElementById('rzp-pay-fail')?.addEventListener('click', () => { hide(rzp); show(fail); });
+      document.getElementById('demo-success-btn')?.addEventListener('click', () => show(succ));
+      document.getElementById('demo-fail-btn')?.addEventListener('click', () => show(fail));
+      document.getElementById('close-success')?.addEventListener('click', () => hide(succ));
+      document.getElementById('close-fail')?.addEventListener('click', () => hide(fail));
+      document.getElementById('retry-fail')?.addEventListener('click', () => { hide(fail); show(rzp); });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editor Right Panel Variants</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'gradient-violet': '#7C3AED',
+        'gradient-blue': '#3B82F6',
+        'gradient-cyan': '#22D3EE',
+        'accent': '#F472B6',
+        'on-accent': '#0B0B14',
+        'surface': '#0B0B14',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#A1A1B5',
+        'surface-container-low': '#0F0F1A',
+        'surface-container': '#14141F',
+        'surface-container-high': '#1C1C2B',
+        'outline': '#2A2A3D',
+        'outline-variant': '#1E1E2E',
+        'success': '#22C55E',
+        'on-success': '#0B0B14',
+        'error': '#EF4444',
+        'on-error': '#0B0B14',
+        'warning': '#F59E0B',
+        'on-warning': '#0B0B14',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'float-bob': '4000ms',
+        'shimmer': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'float-bob': '0ms',
+        'shimmer': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'float-bob': 'ease-in-out',
+        'shimmer': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-surface text-on-surface font-body p-4">
+  <div class="grid grid-cols-4 gap-5 items-stretch">
+
+    <!-- 1. Resize Panel -->
+    <section class="rounded-xl bg-surface-container/85 backdrop-blur-xl border border-on-surface/10 p-5 shadow-[0_0_32px_-12px_rgba(59,130,246,0.4)] flex flex-col justify-between gap-5">
+      <div class="flex flex-col gap-4">
+        <header class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="maximize-2" class="w-4 h-4 text-gradient-blue" stroke-width="1.5" aria-hidden="true"></i>
+            <h2 class="font-headline text-title-md text-on-surface">Resize</h2>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high font-label text-label-sm text-on-surface-variant tabular-nums">0.5 cr</span>
+        </header>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-surface-variant">Width (px)</span>
+            <input type="number" value="2048" class="w-full rounded-md bg-surface-container-high border border-on-surface/10 px-3 py-2 font-label text-label-lg text-on-surface tabular-nums">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-surface-variant">Height (px)</span>
+            <input type="number" value="2048" class="w-full rounded-md bg-surface-container-high border border-on-surface/10 px-3 py-2 font-label text-label-lg text-on-surface tabular-nums">
+          </label>
+        </div>
+
+        <div class="flex items-center justify-between rounded-md bg-surface-container-high/70 border border-on-surface/10 px-3 py-2">
+          <span class="font-label text-label-md text-on-surface">Lock aspect ratio</span>
+          <i data-lucide="lock" class="w-4 h-4 text-gradient-cyan" stroke-width="1.5" aria-hidden="true"></i>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-sm text-on-surface-variant">Presets</span>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" class="px-3 py-2 rounded-md bg-primary/20 border border-primary/50 font-label text-label-sm text-on-surface">Shopify 1:1</button>
+            <button type="button" class="px-3 py-2 rounded-md bg-surface-container-high border border-on-surface/10 font-label text-label-sm text-on-surface-variant">Instagram 4:5</button>
+            <button type="button" class="px-3 py-2 rounded-md bg-surface-container-high border border-on-surface/10 font-label text-label-sm text-on-surface-variant">Blog 16:9</button>
+            <button type="button" class="px-3 py-2 rounded-md bg-surface-container-high border border-on-surface/10 font-label text-label-sm text-on-surface-variant">Amazon HD</button>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="w-full py-3 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 font-label text-label-lg">Apply Resize</button>
+    </section>
+
+    <!-- 2. Compress Panel -->
+    <section class="rounded-xl bg-surface-container/85 backdrop-blur-xl border border-on-surface/10 p-5 shadow-[0_0_32px_-12px_rgba(34,197,94,0.35)] flex flex-col justify-between gap-5">
+      <div class="flex flex-col gap-4">
+        <header class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="minimize-2" class="w-4 h-4 text-success" stroke-width="1.5" aria-hidden="true"></i>
+            <h2 class="font-headline text-title-md text-on-surface">Compress</h2>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high font-label text-label-sm text-on-surface-variant tabular-nums">0.5 cr</span>
+        </header>
+
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-on-surface-variant">Quality</span>
+            <span class="font-label text-label-lg text-on-surface tabular-nums">82%</span>
+          </div>
+          <input type="range" min="10" max="100" value="82" aria-label="Compression quality" class="w-full accent-primary cursor-pointer">
+        </div>
+
+        <div class="rounded-lg bg-surface-container-high border border-success/30 p-4 flex flex-col gap-2 tabular-nums">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-on-surface-variant">Size Saved</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-success/15 text-success font-label text-label-sm">-74%</span>
+          </div>
+          <p class="font-headline text-title-md text-on-surface">4.2 MB → 1.09 MB</p>
+        </div>
+      </div>
+
+      <button type="button" class="w-full py-3 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 font-label text-label-lg">Compress Image</button>
+    </section>
+
+    <!-- 3. Filters Panel -->
+    <section class="rounded-xl bg-surface-container/85 backdrop-blur-xl border border-on-surface/10 p-5 shadow-[0_0_32px_-12px_rgba(244,114,182,0.4)] flex flex-col justify-between gap-5">
+      <div class="flex flex-col gap-4">
+        <header class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-accent" stroke-width="1.5" aria-hidden="true"></i>
+            <h2 class="font-headline text-title-md text-on-surface">Filters</h2>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high font-label text-label-sm text-on-surface-variant tabular-nums">1 cr</span>
+        </header>
+
+        <!-- Filter Thumbnails Carousel -->
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" class="flex flex-col items-center gap-1.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoAEUyxNVii0k-pX0gtGR1P9UBLkr3w1MbFeLC9rx6NfFtJX9zqMpczCrlQsTcTuBcxZ62lIZ8ztADMwuTpBclbTjrSvaV-qQ_v2JTBsAi3eJ8bm-pWbUUhH2IV7UjcR44WgUxape-IjDi8EQH5IoG33IuY_ek08hIbb62mO2JQEKU8GTAeaB121CLYt_1uttnHLd46Mk-KZw2l63hkrLJpcyMfP2XOtL5eWeORfP6lNDPo8uJ1mYjwvf64PGOz0q2tA" alt="Original filter" class="w-full h-14 rounded-sm object-cover border border-on-surface/15">
+            <span class="font-label text-label-sm text-on-surface-variant">Original</span>
+          </button>
+          <button type="button" class="flex flex-col items-center gap-1.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB86JL9tzJn-3F_S-Fj3rrj9mC0Ys3PSg6aJJdetLR3KGtlo2Aw9ni6_idNNffObM_t6rGqYNbT5g8OmlFVflcAwrddbe-mvFipDXcUBF9F6d2TTUtzdz2rQy2ylyESBzfZW8TYrIATfdgo0emIW6hAXM5Y3oJJeO-BQCJY7cwMP75cSqoPaTy3io9NyaUPEtQwVTYA-qWsDgKgrEdTOuvOeeRnXI35bw6uCYMX8_zyWUqnUkLtERG40JRRNPUx9Q21" alt="Studio Pop filter" class="w-full h-14 rounded-sm object-cover border-2 border-accent">
+            <span class="font-label text-label-sm text-on-surface">Studio Pop</span>
+          </button>
+          <button type="button" class="flex flex-col items-center gap-1.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9NyfCW7ep31RYSgXQpj44_lX8rFW0CtjVS_yMaMSvRIqQw3SxFiwOzf2chWYX7uVosFxJEX1gdJUE8VoFa4bFv-WB63guNLVpZ_4Je9p51yCOCTRNR4x7t5V1vk6KluSLDqfosJcWLgeDJl8sGr7USHJQM742Oyidk3F5199wZsJpvcPW3Lz0WVncHeQwryXNrVsV0in2dO-3M828fgIj4j_F7_Ug_enspQy5zPxIbJ3TBb6l" alt="Crisp Matte filter" class="w-full h-14 rounded-sm object-cover border border-on-surface/15">
+            <span class="font-label text-label-sm text-on-surface-variant">Crisp Matte</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-on-surface-variant">Intensity</span>
+            <span class="font-label text-label-lg text-on-surface tabular-nums">75%</span>
+          </div>
+          <input type="range" min="0" max="100" value="75" aria-label="Filter intensity" class="w-full accent-primary cursor-pointer">
+        </div>
+      </div>
+
+      <button type="button" class="w-full py-3 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 font-label text-label-lg">Apply Filter</button>
+    </section>
+
+    <!-- 4. Convert Panel -->
+    <section class="rounded-xl bg-surface-container/85 backdrop-blur-xl border border-on-surface/10 p-5 shadow-[0_0_32px_-12px_rgba(34,211,238,0.4)] flex flex-col justify-between gap-5">
+      <div class="flex flex-col gap-4">
+        <header class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="file-type" class="w-4 h-4 text-gradient-cyan" stroke-width="1.5" aria-hidden="true"></i>
+            <h2 class="font-headline text-title-md text-on-surface">Convert</h2>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high font-label text-label-sm text-on-surface-variant tabular-nums">0.5 cr</span>
+        </header>
+
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-sm text-on-surface-variant">Target Format</span>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container-high border border-on-surface/10 font-label text-label-md text-on-surface-variant">JPG</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container-high border border-on-surface/10 font-label text-label-md text-on-surface-variant">PNG</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary border border-gradient-cyan/50 font-label text-label-md">WebP</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container-high border border-on-surface/10 font-label text-label-md text-on-surface-variant">AVIF</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container-high border border-on-surface/10 font-label text-label-md text-on-surface-variant">GIF</button>
+          </div>
+        </div>
+
+        <div class="rounded-md bg-surface-container-high/70 border border-on-surface/10 p-3 flex items-center gap-2.5">
+          <i data-lucide="check-circle-2" class="w-4 h-4 text-success shrink-0" stroke-width="1.5" aria-hidden="true"></i>
+          <span class="font-body text-body-md text-on-surface-variant">Alpha transparency preserved</span>
+        </div>
+      </div>
+
+      <button type="button" class="w-full py-3 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 font-label text-label-lg">Convert to WebP</button>
+    </section>
+
+  </div>
+
+
+</body></html>

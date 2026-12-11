@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" role="img" aria-label="Pixel AI System Architecture">
+  <rect width="1100" height="300" rx="16" fill="#0B0B14" stroke="#2A2A3D" stroke-width="1.5"/>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <!-- Client -->
+    <rect x="40" y="95" width="230" height="110" rx="12" fill="#14141F" stroke="#7C3AED" stroke-width="1.5"/>
+    <text x="155" y="138" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">React + Vite Client</text>
+    <text x="155" y="162" text-anchor="middle" fill="#A1A1B5" font-size="13">Vercel (/api rewrite)</text>
+    <text x="155" y="182" text-anchor="middle" fill="#22D3EE" font-size="12">Tailwind • Framer Motion</text>
+
+    <!-- Arrow 1 -->
+    <line x1="270" y1="150" x2="360" y2="150" stroke="#3B82F6" stroke-width="2"/>
+    <polygon points="360,145 370,150 360,155" fill="#3B82F6"/>
+    <text x="315" y="138" text-anchor="middle" fill="#A1A1B5" font-size="11">HTTPS / JWT</text>
+
+    <!-- Server -->
+    <rect x="370" y="85" width="250" height="130" rx="12" fill="#14141F" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="495" y="130" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">Express REST API</text>
+    <text x="495" y="154" text-anchor="middle" fill="#A1A1B5" font-size="13">Render (Node.js 20+)</text>
+    <text x="495" y="176" text-anchor="middle" fill="#22D3EE" font-size="12">Auth • Credits • Webhooks</text>
+
+    <!-- Arrows to Services -->
+    <line x1="620" y1="115" x2="720" y2="65" stroke="#2A2A3D" stroke-width="2"/>
+    <line x1="620" y1="140" x2="720" y2="125" stroke="#2A2A3D" stroke-width="2"/>
+    <line x1="620" y1="165" x2="720" y2="185" stroke="#2A2A3D" stroke-width="2"/>
+    <line x1="620" y1="190" x2="720" y2="245" stroke="#2A2A3D" stroke-width="2"/>
+
+    <!-- Services -->
+    <rect x="720" y="35" width="330" height="48" rx="10" fill="#1C1C2B" stroke="#2A2A3D"/>
+    <text x="740" y="64" fill="#FFFFFF" font-size="14" font-weight="600">MongoDB Atlas</text>
+    <text x="1030" y="64" text-anchor="end" fill="#A1A1B5" font-size="12">Users • Images • Ledger</text>
+
+    <rect x="720" y="97" width="330" height="48" rx="10" fill="#1C1C2B" stroke="#2A2A3D"/>
+    <text x="740" y="126" fill="#FFFFFF" font-size="14" font-weight="600">Cloudinary</text>
+    <text x="1030" y="126" text-anchor="end" fill="#A1A1B5" font-size="12">Storage • Transforms • BG Remove</text>
+
+    <rect x="720" y="159" width="330" height="48" rx="10" fill="#1C1C2B" stroke="#2A2A3D"/>
+    <text x="740" y="188" fill="#FFFFFF" font-size="14" font-weight="600">Razorpay (Test Mode)</text>
+    <text x="1030" y="188" text-anchor="end" fill="#A1A1B5" font-size="12">Orders • HMAC Verify • Webhooks</text>
+
+    <rect x="720" y="221" width="330" height="48" rx="10" fill="#1C1C2B" stroke="#2A2A3D"/>
+    <text x="740" y="250" fill="#FFFFFF" font-size="14" font-weight="600">Google OAuth 2.0</text>
+    <text x="1030" y="250" text-anchor="end" fill="#A1A1B5" font-size="12">Server-Side ID Token Verify</text>
+  </g>
+</svg>

@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Pixel Not Found | Pixel AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'gradient-violet': '#7C3AED',
+        'gradient-blue': '#3B82F6',
+        'gradient-cyan': '#22D3EE',
+        'accent': '#F472B6',
+        'on-accent': '#0B0B14',
+        'surface': '#0B0B14',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#A1A1B5',
+        'surface-container-low': '#0F0F1A',
+        'surface-container': '#14141F',
+        'surface-container-high': '#1C1C2B',
+        'outline': '#2A2A3D',
+        'outline-variant': '#1E1E2E',
+        'success': '#22C55E',
+        'on-success': '#0B0B14',
+        'error': '#EF4444',
+        'on-error': '#0B0B14',
+        'warning': '#F59E0B',
+        'on-warning': '#0B0B14',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'float-bob': '4000ms',
+        'shimmer': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'float-bob': '0ms',
+        'shimmer': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'float-bob': 'ease-in-out',
+        'shimmer': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>
+    @keyframes glitchShift {
+      0%, 100% { transform: translate(0, 0); }
+      20% { transform: translate(-3px, 2px); }
+      40% { transform: translate(3px, -2px); }
+      60% { transform: translate(-2px, -1px); }
+      80% { transform: translate(2px, 2px); }
+    }
+    .glitch-cyan { animation: glitchShift 2.4s steps(2, end) infinite; }
+    .glitch-pink { animation: glitchShift 2.1s steps(2, end) infinite reverse; }
+    .pixel-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-[1024px] bg-surface pixel-grid-bg relative overflow-hidden flex flex-col items-center justify-center p-8 text-center" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Ambient Blobs -->
+    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-gradient-violet/25 blur-[130px]"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full bg-gradient-cyan/15 blur-[130px]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-lg rounded-xl bg-surface-container/80 backdrop-blur-xl border border-on-surface/10 p-12 shadow-[0_0_60px_-12px_rgba(124,58,237,0.5)] flex flex-col items-center gap-6">
+
+      <!-- Glitchy Pixelated 404 -->
+      <div class="relative select-none py-2">
+        <span aria-hidden="true" class="glitch-cyan absolute inset-0 font-headline text-display-lg tracking-widest text-gradient-cyan opacity-70 translate-x-1 -translate-y-1">404</span>
+        <span aria-hidden="true" class="glitch-pink absolute inset-0 font-headline text-display-lg tracking-widest text-accent opacity-70 -translate-x-1 translate-y-1">404</span>
+        <h1 class="relative font-headline text-display-lg tracking-widest text-on-surface">404</h1>
+      </div>
+
+      <!-- Floating Pixel Blocks -->
+      <div class="flex items-center gap-2" aria-hidden="true">
+        <span class="w-3 h-3 rounded-sm bg-primary"></span>
+        <span class="w-3 h-3 rounded-sm bg-gradient-cyan"></span>
+        <span class="w-3 h-3 rounded-sm bg-accent"></span>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">This pixel wandered off the canvas</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">The page or edited asset you&#39;re looking for doesn&#39;t exist or was moved.</p>
+      </div>
+
+      <a href="../pixel-ai-dashboard/PixelAIDashboard.html" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-md bg-gradient-to-r from-primary-container via-primary to-gradient-violet text-on-primary border border-gradient-cyan/40 shadow-[0_0_28px_-4px_rgba(124,58,237,0.7)] font-label text-label-lg">
+        <i data-lucide="arrow-left" class="w-4 h-4" stroke-width="1.5" aria-hidden="true"></i>
+        <span>Back to dashboard</span>
+      </a>
+    </div>
+
+  </main>
+
+
+</body></html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skeleton Loading States — Pixel AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'gradient-violet': '#7C3AED',
+        'gradient-blue': '#3B82F6',
+        'gradient-cyan': '#22D3EE',
+        'accent': '#F472B6',
+        'on-accent': '#0B0B14',
+        'surface': '#0B0B14',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#A1A1B5',
+        'surface-container-low': '#0F0F1A',
+        'surface-container': '#14141F',
+        'surface-container-high': '#1C1C2B',
+        'outline': '#2A2A3D',
+        'outline-variant': '#1E1E2E',
+        'success': '#22C55E',
+        'on-success': '#0B0B14',
+        'error': '#EF4444',
+        'on-error': '#0B0B14',
+        'warning': '#F59E0B',
+        'on-warning': '#0B0B14',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'float-bob': '4000ms',
+        'shimmer': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'float-bob': '0ms',
+        'shimmer': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'float-bob': 'ease-in-out',
+        'shimmer': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-surface text-on-surface font-body p-4">
+  <div class="flex flex-col gap-6" aria-busy="true" aria-label="Loading content">
+
+    <!-- Skeleton Tool Cards -->
+    <div class="grid grid-cols-3 gap-4">
+      <div class="rounded-lg bg-surface-container/80 border border-on-surface/10 p-5 flex flex-col gap-4 animate-pulse">
+        <div class="flex items-center justify-between">
+          <div class="w-10 h-10 rounded-md bg-surface-container-high"></div>
+          <div class="w-12 h-5 rounded-full bg-surface-container-high"></div>
+        </div>
+        <div class="h-5 w-2/3 rounded-sm bg-surface-container-high"></div>
+        <div class="h-4 w-full rounded-sm bg-surface-container-high"></div>
+      </div>
+
+      <div class="rounded-lg bg-surface-container/80 border border-on-surface/10 p-5 flex flex-col gap-4 animate-pulse">
+        <div class="flex items-center justify-between">
+          <div class="w-10 h-10 rounded-md bg-surface-container-high"></div>
+          <div class="w-12 h-5 rounded-full bg-surface-container-high"></div>
+        </div>
+        <div class="h-5 w-1/2 rounded-sm bg-surface-container-high"></div>
+        <div class="h-4 w-5/6 rounded-sm bg-surface-container-high"></div>
+      </div>
+
+      <div class="rounded-lg bg-surface-container/80 border border-on-surface/10 p-5 flex flex-col gap-4 animate-pulse">
+        <div class="flex items-center justify-between">
+          <div class="w-10 h-10 rounded-md bg-surface-container-high"></div>
+          <div class="w-12 h-5 rounded-full bg-surface-container-high"></div>
+        </div>
+        <div class="h-5 w-3/5 rounded-sm bg-surface-container-high"></div>
+        <div class="h-4 w-full rounded-sm bg-surface-container-high"></div>
+      </div>
+    </div>
+
+    <!-- Skeleton Image Grid -->
+    <div class="grid grid-cols-4 gap-4">
+      <div class="rounded-lg bg-surface-container/80 border border-on-surface/10 overflow-hidden animate-pulse">
+        <div class="h-40 bg-surface-container-high"></div>
+        <div class="p-3.5 flex items-center justify-between">
+          <div class="h-4 w-20 rounded-full bg-surface-container-high"></div>
+          <div class="h-3 w-10 rounded-sm bg-surface-container-high"></div>
+        </div>
+      </div>
+
+      <div class="rounded-lg bg-surface-container/80 border border-on-surface/10 overflow-hidden animate-pulse">
+        <div class="h-40 bg-surface-container-high"></div>
+        <div class="p-3.5 flex items-center justify-between">
+          <div class="h-4 w-16 rounded-full bg-surface-container-high"></div>
+          <div class="h-3 w-10 rounded-sm bg-surface-container-high"></div>
+        </div>
+      </div>
+
+      <div class="rounded-lg bg-surface-container/80 border border-on-surface/10 overflow-hidden animate-pulse">
+        <div class="h-40 bg-surface-container-high"></div>
+        <div class="p-3.5 flex items-center justify-between">
+          <div class="h-4 w-24 rounded-full bg-surface-container-high"></div>
+          <div class="h-3 w-10 rounded-sm bg-surface-container-high"></div>
+        </div>
+      </div>
+
+      <div class="rounded-lg bg-surface-container/80 border border-on-surface/10 overflow-hidden animate-pulse">
+        <div class="h-40 bg-surface-container-high"></div>
+        <div class="p-3.5 flex items-center justify-between">
+          <div class="h-4 w-20 rounded-full bg-surface-container-high"></div>
+          <div class="h-3 w-10 rounded-sm bg-surface-container-high"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+</body></html>
