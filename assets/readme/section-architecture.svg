@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 72" width="1100" height="72" role="img" aria-label="02 System Architecture">
-  <rect width="1100" height="72" rx="12" fill="#14141F" stroke="#2A2A3D" stroke-width="1"/>
-  <text x="28" y="44" fill="#7C3AED" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">02</text>
-  <text x="64" y="44" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700">Same-origin proxy, atomic credits, and zero-flicker previews.</text>
-  <text x="1072" y="43" text-anchor="end" fill="#A1A1B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">MERN + Cloudinary + Razorpay</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">How Pixel AI processes an edit</title>
+  <desc id="desc">UNDER THE HOOD, section 02.</desc>
+  <defs><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#616a8d" stroke-opacity=".16"/></pattern><clipPath id="panel"><rect width="1200" height="150" rx="32"/></clipPath></defs>
+  <rect x="0" y="0" width="1200" height="150" rx="32" fill="#131827"/><rect x="0" y="0" width="1200" height="150" rx="32" fill="url(#grid)"/>
+  <text x="56" y="42" font-size="18" font-weight="700" fill="#abb6cc" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">UNDER THE HOOD</text>
+  <rect x="56" y="57" width="49" height="4" rx="2" fill="#64d0bd"/>
+  <text x="55" y="115" font-size="43" font-weight="760" fill="#fffdf8">How Pixel AI processes an edit</text>
+  <circle cx="1038" cy="102" r="7" fill="#ff775b"/>
+  <text x="1100" y="113" font-size="66" font-weight="790" fill="#3c455e" text-anchor="middle">02</text>
 </svg>

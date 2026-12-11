@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">Resize and adjust an image</title>
+  <desc id="desc">Illustration with editable crop handles on an image and separate controls for dimensions and filters.</desc>
+  <defs><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#a8a2c4" stroke-opacity=".16"/></pattern><clipPath id="panel"><rect width="1200" height="334" rx="32"/></clipPath><g id="bottle">
+    <path d="M24 38c0-10 3-15 15-22v-7h30v7c12 7 15 12 15 22v66c0 12-8 20-20 20H44c-12 0-20-8-20-20Z" fill="#6b5cda" stroke="#3c3376" stroke-width="2"/>
+    <path d="M25 49h58v50H25z" fill="#f7edd9"/>
+    <path d="M35 71h38m-31 9h24" stroke="#564bc1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 36c0-5 3-8 8-11m-8 76v5" fill="none" stroke="#c6bdfb" stroke-width="3" stroke-linecap="round"/>
+    <rect x="36" y="0" width="36" height="19" rx="4" fill="#202339"/>
+    <path d="M43 4v10m7-10v10m7-10v10m7-10v10" stroke="#5d6386" stroke-width="1.6"/>
+  </g></defs>
+  <rect x="0" y="0" width="1200" height="334" rx="32" fill="#f5f3f7"/><rect x="0" y="0" width="1200" height="334" rx="32" fill="url(#grid)"/>
+  <text x="57" y="61" font-size="18" font-weight="700" fill="#52517c" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">02  /  RESIZE AND FILTERS</text>
+  <rect x="57" y="75" width="44" height="4" rx="2" fill="#ff775b"/>
+  <text x="54" y="137" font-size="50" font-weight="790" fill="#141b2c" letter-spacing="-1.8">Change the</text>
+  <text x="54" y="189" font-size="50" font-weight="790" fill="#141b2c" letter-spacing="-1.8">frame or tone</text>
+  <text x="58" y="227" font-size="24" font-weight="480" fill="#3b4555">Set custom dimensions or use a preset.</text>
+  <text x="58" y="259" font-size="24" font-weight="480" fill="#3b4555">Preview filters as you adjust them.</text>
+  <rect x="57" y="282" width="184" height="35" rx="17" fill="#131827"/>
+  <text x="149" y="305" font-size="16" font-weight="740" fill="#fffdf8" text-anchor="middle">FIT · FILL · SCALE</text>
+  <rect x="593" y="26" width="574" height="282" rx="23" fill="#171b2c" stroke="#dcd8e7" stroke-width="2"/>
+  <text x="617" y="58" font-size="16" font-weight="700" fill="#bdc7e2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">IMAGE PREVIEW</text>
+  <rect x="617" y="77" width="315" height="204" rx="12" fill="#242940"/>
+  <rect x="662" y="99" width="225" height="160" rx="4" fill="#d9ccf3"/>
+  <path d="M662 203h225v52a4 4 0 0 1-4 4H666a4 4 0 0 1-4-4Z" fill="#a495d9"/>
+  <circle cx="838" cy="144" r="26" fill="#f0dbe9"/>
+  <use href="#bottle" transform="translate(719 112) scale(1.05)"/>
+  <path d="M662 99h225v160H662z" fill="none" stroke="#64d0bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M737 99v160m75-160v160m-150-107h225m-225 54h225" fill="none" stroke="#fbf6ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity=".54"/>
+  <rect x="657" y="94" width="10" height="10" rx="2" fill="#64d0bd"/>
+  <rect x="882" y="94" width="10" height="10" rx="2" fill="#64d0bd"/>
+  <rect x="882" y="254" width="10" height="10" rx="2" fill="#64d0bd"/>
+  <rect x="657" y="254" width="10" height="10" rx="2" fill="#64d0bd"/>
+  <rect x="950" y="77" width="190" height="204" rx="12" fill="#22283a"/>
+  <text x="967" y="107" font-size="15" font-weight="700" fill="#bdc7e2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">DIMENSIONS</text>
+  <rect x="967" y="119" width="156" height="37" rx="7" fill="#111524"/>
+  <text x="1045" y="144" font-size="21" font-weight="660" fill="#fffdf8" text-anchor="middle">1080 × 1080</text>
+  <text x="967" y="193" font-size="14" font-weight="700" fill="#bdc7e2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">FILTER STRENGTH</text>
+  <path d="M971 218h146" fill="none" stroke="#525d79" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M971 218h103" fill="none" stroke="#64d0bd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1074" cy="218" r="9" fill="#64d0bd"/>
+  <rect x="967" y="239" width="39" height="23" rx="6" fill="#aeb6d4"/>
+  <rect x="1025" y="239" width="39" height="23" rx="6" fill="#ae96e9"/>
+  <rect x="1084" y="239" width="39" height="23" rx="6" fill="#d8ae9c"/>
+</svg>

@@ -1,55 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Pixel AI — AI-Powered Image Editing SaaS">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0B14"/>
-      <stop offset="100%" stop-color="#14141F"/>
-    </linearGradient>
-    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
-      <stop offset="100%" stop-color="#22D3EE"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="20%" r="60%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#0B0B14" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-
-  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="20" fill="url(#glow)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#2A2A3D" stroke-width="1.5"/>
-
-  <!-- Pill Badge -->
-  <rect x="470" y="54" width="260" height="32" rx="16" fill="#25005A" stroke="#7C3AED" stroke-opacity="0.5"/>
-  <text x="600" y="75" text-anchor="middle" fill="#EADDFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">
-    FULL-STACK AI IMAGE STUDIO
-  </text>
-
-  <!-- Title -->
-  <text x="600" y="152" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">
-    Pixel <tspan fill="url(#brand)">AI</tspan>
-  </text>
-
-  <!-- Subtitle -->
-  <text x="600" y="198" text-anchor="middle" fill="#A1A1B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="400">
-    One-click AI background removal, smart resize, compression, studio filters, and format conversion.
-  </text>
-
-  <!-- Tool Chips -->
-  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
-    <rect x="235" y="238" width="130" height="34" rx="17" fill="#1C1C2B" stroke="#2A2A3D"/>
-    <text x="300" y="260" fill="#22D3EE">Remove BG</text>
-
-    <rect x="380" y="238" width="110" height="34" rx="17" fill="#1C1C2B" stroke="#2A2A3D"/>
-    <text x="435" y="260" fill="#FFFFFF">Resize</text>
-
-    <rect x="505" y="238" width="120" height="34" rx="17" fill="#1C1C2B" stroke="#2A2A3D"/>
-    <text x="565" y="260" fill="#FFFFFF">Compress</text>
-
-    <rect x="640" y="238" width="110" height="34" rx="17" fill="#1C1C2B" stroke="#2A2A3D"/>
-    <text x="695" y="260" fill="#FFFFFF">Filters</text>
-
-    <rect x="765" y="238" width="110" height="34" rx="17" fill="#1C1C2B" stroke="#2A2A3D"/>
-    <text x="820" y="260" fill="#F472B6">Convert</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="396" viewBox="0 0 1200 396" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">Pixel AI image studio</title>
+  <desc id="desc">Five tools for everyday edits and 10 starter credits. Three overlapping cards illustrate an uploaded product photo, a transparent cutout and adjustable image settings.</desc>
+  <defs><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#606d9a" stroke-opacity=".16"/></pattern><clipPath id="panel"><rect width="1200" height="396" rx="32"/></clipPath><pattern id="checker" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#f8f7f4"/><path d="M0 0h14v14H0zM14 14h14v14H14z" fill="#d9dbe4"/></pattern><g id="bottle">
+    <path d="M24 38c0-10 3-15 15-22v-7h30v7c12 7 15 12 15 22v66c0 12-8 20-20 20H44c-12 0-20-8-20-20Z" fill="#6b5cda" stroke="#3c3376" stroke-width="2"/>
+    <path d="M25 49h58v50H25z" fill="#f7edd9"/>
+    <path d="M35 71h38m-31 9h24" stroke="#564bc1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 36c0-5 3-8 8-11m-8 76v5" fill="none" stroke="#c6bdfb" stroke-width="3" stroke-linecap="round"/>
+    <rect x="36" y="0" width="36" height="19" rx="4" fill="#202339"/>
+    <path d="M43 4v10m7-10v10m7-10v10m7-10v10" stroke="#5d6386" stroke-width="1.6"/>
+  </g></defs>
+  <rect x="0" y="0" width="1200" height="396" rx="32" fill="#131827"/><rect x="0" y="0" width="1200" height="396" rx="32" fill="url(#grid)"/>
+  <g clip-path="url(#panel)"><circle cx="1130" cy="55" r="118" fill="#f48683" opacity=".08"/><circle cx="1103" cy="342" r="129" fill="#58d7cc" opacity=".06"/><path d="M652 323C785 354 869 238 1000 269s157 25 229-34" fill="none" stroke="#8aa4d0" stroke-width="2" stroke-opacity=".17" stroke-dasharray="6 10"/></g>
+  <text x="68" y="66" font-size="18" font-weight="700" fill="#bdc8dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">BROWSER-BASED IMAGE EDITOR</text>
+  <rect x="68" y="84" width="54" height="5" rx="2" fill="#ff775b"/>
+  <text x="65" y="181" font-size="108" font-weight="610" fill="#fffdf8" letter-spacing="-6">Pixel AI</text>
+  <text x="68" y="261" font-size="72" font-weight="560" fill="#fffdf8" letter-spacing="-3">image studio</text>
+  <rect x="69" y="278" width="309" height="13" rx="4" fill="#64d0bd"/>
+  <text x="68" y="327" font-size="27" font-weight="450" fill="#fffdf8">Five tools for everyday image edits.</text>
+  <text x="69" y="366" font-size="18" font-weight="700" fill="#abb6cc" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">10 FREE STARTER CREDITS</text>
+  <g transform="translate(803 29) rotate(5)">
+  <rect x="8" y="11" width="292" height="179" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="292" height="179" rx="19" fill="#f4f0e7"/>
+  <text x="23" y="32" font-size="17" font-weight="700" fill="#141b2c" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">ORIGINAL</text>
+  <rect x="22" y="48" width="249" height="109" rx="13" fill="#e2b995"/>
+  <path d="M35 89h220a16 16 0 0 1 16 16v39a13 13 0 0 1-13 13H35a13 13 0 0 1-13-13v-39a16 16 0 0 1 13-16Z" fill="#dca986"/>
+  <circle cx="214" cy="87" r="23" fill="#f6d8a8"/>
+  <ellipse cx="148" cy="146" rx="48" ry="5" fill="#956748" opacity=".42"/>
+  <use href="#bottle" transform="translate(110 55) scale(0.71)"/>
+  </g>
+  <g transform="translate(682 199) rotate(-7)">
+  <rect x="8" y="11" width="292" height="157" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="292" height="157" rx="19" fill="#64d0bd"/>
+  <text x="21" y="34" font-size="17" font-weight="700" fill="#141b2c" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">TRANSPARENT PNG</text>
+  <rect x="20" y="48" width="252" height="88" rx="12" fill="url(#checker)"/>
+  <use href="#bottle" transform="translate(107 51) scale(0.65)"/>
+  <path d="M36 71v-10h11m199 0h11v10m0 42v10h-11m-199 0H36v-10" fill="none" stroke="#665bd6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(899 224) rotate(7)">
+  <rect x="8" y="11" width="240" height="134" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="240" height="134" rx="19" fill="#665bd6"/>
+  <text x="21" y="34" font-size="17" font-weight="700" fill="#fffdf8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">ADJUST</text>
+  <path d="M27 85h182" fill="none" stroke="#c3b9ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="58" cy="85" r="12" fill="#64d0bd"/>
+  <circle cx="121" cy="85" r="11" fill="#ff775b"/>
+  <circle cx="180" cy="85" r="12" fill="#fffdf8"/>
+  <rect x="27" y="108" width="77" height="3" rx="1" fill="#aaa2fb"/>
+  <rect x="111" y="108" width="98" height="3" rx="1" fill="#aaa2fb"/>
   </g>
 </svg>

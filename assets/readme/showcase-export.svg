@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">Compress and export</title>
+  <desc id="desc">An illustrated export panel shows compression quality and the available image formats.</desc>
+  <defs><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#6a7193" stroke-opacity=".16"/></pattern><clipPath id="panel"><rect width="1200" height="334" rx="32"/></clipPath></defs>
+  <rect x="0" y="0" width="1200" height="334" rx="32" fill="#131827"/><rect x="0" y="0" width="1200" height="334" rx="32" fill="url(#grid)"/>
+  <text x="57" y="61" font-size="18" font-weight="700" fill="#64d0bd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">03  /  COMPRESSION AND CONVERSION</text>
+  <rect x="57" y="75" width="44" height="4" rx="2" fill="#ff775b"/>
+  <text x="54" y="137" font-size="50" font-weight="790" fill="#fffdf8" letter-spacing="-1.8">Export for</text>
+  <text x="54" y="189" font-size="50" font-weight="790" fill="#fffdf8" letter-spacing="-1.8">where it goes</text>
+  <text x="58" y="227" font-size="24" font-weight="480" fill="#c3cde0">Compare file sizes as you tune quality.</text>
+  <text x="58" y="259" font-size="24" font-weight="480" fill="#c3cde0">Choose the format your upload needs.</text>
+  <rect x="57" y="282" width="157" height="35" rx="17" fill="#ff775b"/>
+  <text x="135.5" y="305" font-size="16" font-weight="740" fill="#141b2c" text-anchor="middle">QUALITY 10–100</text>
+  <rect x="593" y="26" width="574" height="282" rx="23" fill="#20263a" stroke="#39435e" stroke-width="2"/>
+  <text x="622" y="61" font-size="16" font-weight="700" fill="#bec8de" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">EXPORT FORMAT</text>
+  <rect x="621" y="83" width="94" height="43" rx="9" fill="#111627"/>
+  <text x="668" y="111" font-size="20" font-weight="740" fill="#fffdf8" text-anchor="middle">JPG</text>
+  <rect x="725" y="83" width="94" height="43" rx="9" fill="#111627"/>
+  <text x="772" y="111" font-size="20" font-weight="740" fill="#fffdf8" text-anchor="middle">PNG</text>
+  <rect x="829" y="83" width="94" height="43" rx="9" fill="#64d0bd"/>
+  <text x="876" y="111" font-size="20" font-weight="740" fill="#141b2c" text-anchor="middle">WebP</text>
+  <rect x="933" y="83" width="94" height="43" rx="9" fill="#111627"/>
+  <text x="980" y="111" font-size="20" font-weight="740" fill="#fffdf8" text-anchor="middle">AVIF</text>
+  <rect x="1037" y="83" width="94" height="43" rx="9" fill="#111627"/>
+  <text x="1084" y="111" font-size="20" font-weight="740" fill="#fffdf8" text-anchor="middle">GIF</text>
+  <text x="622" y="179" font-size="16" font-weight="700" fill="#bec8de" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">COMPRESSION QUALITY</text>
+  <text x="1134" y="179" font-size="23" font-weight="750" fill="#64d0bd" text-anchor="end">72%</text>
+  <path d="M627 208h501" fill="none" stroke="#4d5873" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M627 208h362" fill="none" stroke="#ff775b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="989" cy="208" r="11" fill="#ff775b"/>
+  <rect x="622" y="239" width="104" height="35" rx="17" fill="#323c55"/>
+  <text x="674" y="262" font-size="16" font-weight="740" fill="#fffdf8" text-anchor="middle">LOW</text>
+  <rect x="738" y="239" width="104" height="35" rx="17" fill="#f4f0e7"/>
+  <text x="790" y="262" font-size="16" font-weight="740" fill="#141b2c" text-anchor="middle">MEDIUM</text>
+  <rect x="854" y="239" width="104" height="35" rx="17" fill="#323c55"/>
+  <text x="906" y="262" font-size="16" font-weight="740" fill="#fffdf8" text-anchor="middle">HIGH</text>
+</svg>

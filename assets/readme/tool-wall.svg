@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="737" viewBox="0 0 1200 737" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">Five editing tools and 10 starter credits</title>
+  <desc id="desc">Background removal, smart resize, compression, studio filters and format conversion. Sign in to start with ten credits.</desc>
+  <defs><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#ae9f8d" stroke-opacity=".16"/></pattern><clipPath id="panel"><rect width="1200" height="737" rx="32"/></clipPath><pattern id="checker" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#f8f7f4"/><path d="M0 0h14v14H0zM14 14h14v14H14z" fill="#d9dbe4"/></pattern><g id="bottle">
+    <path d="M24 38c0-10 3-15 15-22v-7h30v7c12 7 15 12 15 22v66c0 12-8 20-20 20H44c-12 0-20-8-20-20Z" fill="#6b5cda" stroke="#3c3376" stroke-width="2"/>
+    <path d="M25 49h58v50H25z" fill="#f7edd9"/>
+    <path d="M35 71h38m-31 9h24" stroke="#564bc1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 36c0-5 3-8 8-11m-8 76v5" fill="none" stroke="#c6bdfb" stroke-width="3" stroke-linecap="round"/>
+    <rect x="36" y="0" width="36" height="19" rx="4" fill="#202339"/>
+    <path d="M43 4v10m7-10v10m7-10v10m7-10v10" stroke="#5d6386" stroke-width="1.6"/>
+  </g></defs>
+  <rect x="0" y="0" width="1200" height="737" rx="32" fill="#f4f0e7"/><rect x="0" y="0" width="1200" height="737" rx="32" fill="url(#grid)"/>
+  <text x="57" y="62" font-size="18" font-weight="700" fill="#526077" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">THE PIXEL AI TOOLKIT</text>
+  <rect x="57" y="79" width="52" height="5" rx="2" fill="#ff775b"/>
+  <text x="55" y="136" font-size="46" font-weight="760" fill="#141b2c">Five tools for the images you work with</text>
+  <g transform="translate(60 181) rotate(-3 169 112)">
+  <rect x="8" y="11" width="337" height="220" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="337" height="220" rx="19" fill="#131827"/>
+  <text x="23" y="38" font-size="16" font-weight="700" fill="#64d0bd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">BACKGROUND REMOVAL</text>
+  <text x="23" y="78" font-size="31" font-weight="760" fill="#fffdf8">Cut out the</text>
+  <text x="23" y="112" font-size="31" font-weight="760" fill="#fffdf8">subject.</text>
+  <g transform="translate(169 102) scale(.73)">
+  <path d="M27 68v-32h36m68 0h36v32m0 48v30h-36m-68 0H27v-30" fill="none" stroke="#64d0bd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="50" y="43" width="94" height="94" rx="10" fill="url(#checker)"/>
+  <use href="#bottle" transform="translate(70 56) scale(0.56)"/>
+  </g>
+  </g>
+  <g transform="translate(431 169) rotate(2 169 112)">
+  <rect x="8" y="11" width="337" height="220" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="337" height="220" rx="19" fill="#e9e3fc"/>
+  <text x="23" y="38" font-size="16" font-weight="700" fill="#5144aa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">SMART RESIZE</text>
+  <text x="23" y="78" font-size="31" font-weight="760" fill="#141b2c">Frame for</text>
+  <text x="23" y="112" font-size="31" font-weight="760" fill="#141b2c">any canvas.</text>
+  <g transform="translate(169 102) scale(.73)">
+  <rect x="26" y="34" width="130" height="108" rx="9" fill="none" stroke="#665bd6" stroke-width="3"/>
+  <rect x="69" y="59" width="110" height="92" rx="8" fill="none" stroke="#665bd6" stroke-width="3" stroke-dasharray="7 8"/>
+  <circle cx="26" cy="34" r="6" fill="#665bd6"/>
+  <circle cx="156" cy="34" r="6" fill="#665bd6"/>
+  <circle cx="26" cy="142" r="6" fill="#665bd6"/>
+  <circle cx="156" cy="142" r="6" fill="#665bd6"/>
+  </g>
+  </g>
+  <g transform="translate(795 183) rotate(-2 169 112)">
+  <rect x="8" y="11" width="337" height="220" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="337" height="220" rx="19" fill="#ffd06a"/>
+  <text x="23" y="38" font-size="16" font-weight="700" fill="#69421b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">COMPRESSION</text>
+  <text x="23" y="78" font-size="31" font-weight="760" fill="#141b2c">Make the</text>
+  <text x="23" y="112" font-size="31" font-weight="760" fill="#141b2c">file smaller.</text>
+  <g transform="translate(169 102) scale(.73)">
+  <rect x="25" y="50" width="156" height="12" rx="6" fill="#141b2c" opacity=".19"/>
+  <rect x="25" y="50" width="100" height="12" rx="6" fill="#141b2c"/>
+  <rect x="25" y="81" width="156" height="12" rx="6" fill="#141b2c" opacity=".19"/>
+  <rect x="25" y="81" width="65" height="12" rx="6" fill="#141b2c"/>
+  <rect x="25" y="112" width="156" height="12" rx="6" fill="#141b2c" opacity=".19"/>
+  <rect x="25" y="112" width="40" height="12" rx="6" fill="#141b2c"/>
+  </g>
+  </g>
+  <g transform="translate(57 445) rotate(2 169 112)">
+  <rect x="8" y="11" width="337" height="220" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="337" height="220" rx="19" fill="#fffdf8"/>
+  <text x="23" y="38" font-size="16" font-weight="700" fill="#32665e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">STUDIO FILTERS</text>
+  <text x="23" y="78" font-size="31" font-weight="760" fill="#141b2c">Find the</text>
+  <text x="23" y="112" font-size="31" font-weight="760" fill="#141b2c">right tone.</text>
+  <g transform="translate(169 102) scale(.73)">
+  <rect x="25" y="43" width="151" height="97" rx="10" fill="#e0e1ef"/>
+  <path d="M26 129l44-42 24 25 25-34 57 50v12H26z" fill="#6056bf"/>
+  <circle cx="71" cy="68" r="10" fill="#ff775b"/>
+  <path d="M29 140h147" fill="none" stroke="#303465" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 43v97" fill="none" stroke="#fffdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="104" cy="96" r="9" fill="#fffdf8"/>
+  </g>
+  </g>
+  <g transform="translate(427 454) rotate(-3 169 112)">
+  <rect x="8" y="11" width="337" height="220" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="337" height="220" rx="19" fill="#ff775b"/>
+  <text x="23" y="38" font-size="16" font-weight="700" fill="#4e292a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">FORMAT CONVERSION</text>
+  <text x="23" y="78" font-size="31" font-weight="760" fill="#141b2c">Switch formats</text>
+  <text x="23" y="112" font-size="31" font-weight="760" fill="#141b2c">in one step.</text>
+  <g transform="translate(169 102) scale(.73)">
+  <rect x="25" y="64" width="58" height="42" rx="11" fill="#fffdf8"/>
+  <text x="54" y="92" font-size="18" font-weight="750" fill="#141b2c" text-anchor="middle">PNG</text>
+  <path d="M91 86h23m-8-8 8 8-8 8" fill="none" stroke="#141b2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="121" y="64" width="70" height="42" rx="11" fill="#141b2c"/>
+  <text x="156" y="92" font-size="18" font-weight="750" fill="#fffdf8" text-anchor="middle">WebP</text>
+  </g>
+  </g>
+  <g transform="translate(797 441) rotate(2 169 112)">
+  <rect x="8" y="11" width="337" height="220" rx="19" fill="#141b2c" opacity=".13"/>
+  <rect x="0" y="0" width="337" height="220" rx="19" fill="#d9f1e8"/>
+  <text x="23" y="38" font-size="16" font-weight="700" fill="#32665e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">STARTER CREDITS</text>
+  <text x="23" y="78" font-size="31" font-weight="760" fill="#141b2c">Try an edit</text>
+  <text x="23" y="112" font-size="31" font-weight="760" fill="#141b2c">with 10 credits.</text>
+  <g transform="translate(169 102) scale(.73)">
+  <rect x="28" y="56" width="134" height="64" rx="13" fill="none" stroke="#141b2c" stroke-width="3"/>
+  <circle cx="61" cy="88" r="11" fill="#64d0bd"/>
+  <circle cx="95" cy="88" r="11" fill="#665bd6"/>
+  <circle cx="129" cy="88" r="11" fill="#ff775b"/>
+  </g>
+  </g>
+</svg>

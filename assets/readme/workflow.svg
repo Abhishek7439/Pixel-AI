@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="443" viewBox="0 0 1200 443" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">Upload, preview and download</title>
+  <desc id="desc">Pixel AI lets users compare the original with the edited image before they download it.</desc>
+  <defs><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#aba9cb" stroke-opacity=".16"/></pattern><clipPath id="panel"><rect width="1200" height="443" rx="32"/></clipPath><g id="bottle">
+    <path d="M24 38c0-10 3-15 15-22v-7h30v7c12 7 15 12 15 22v66c0 12-8 20-20 20H44c-12 0-20-8-20-20Z" fill="#6b5cda" stroke="#3c3376" stroke-width="2"/>
+    <path d="M25 49h58v50H25z" fill="#f7edd9"/>
+    <path d="M35 71h38m-31 9h24" stroke="#564bc1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 36c0-5 3-8 8-11m-8 76v5" fill="none" stroke="#c6bdfb" stroke-width="3" stroke-linecap="round"/>
+    <rect x="36" y="0" width="36" height="19" rx="4" fill="#202339"/>
+    <path d="M43 4v10m7-10v10m7-10v10m7-10v10" stroke="#5d6386" stroke-width="1.6"/>
+  </g><pattern id="checker" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#f8f7f4"/><path d="M0 0h14v14H0zM14 14h14v14H14z" fill="#d9dbe4"/></pattern></defs>
+  <rect x="0" y="0" width="1200" height="443" rx="32" fill="#ececf4"/><rect x="0" y="0" width="1200" height="443" rx="32" fill="url(#grid)"/>
+  <text x="55" y="53" font-size="18" font-weight="700" fill="#526077" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">EDITING WORKFLOW</text>
+  <text x="54" y="112" font-size="44" font-weight="770" fill="#141b2c">Upload, preview, download</text>
+  <rect x="57" y="144" width="475" height="248" rx="22" fill="#fffdf8"/>
+  <rect x="663" y="144" width="480" height="248" rx="22" fill="#131827"/>
+  <text x="81" y="179" font-size="17" font-weight="700" fill="#526077" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">ORIGINAL</text>
+  <text x="689" y="179" font-size="17" font-weight="700" fill="#64d0bd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">RESULT</text>
+  <rect x="81" y="195" width="426" height="143" rx="11" fill="#e7bd96"/>
+  <path d="M81 285h426v42a11 11 0 0 1-11 11H92a11 11 0 0 1-11-11Z" fill="#d5a381"/>
+  <circle cx="369" cy="232" r="25" fill="#f8d9ab"/>
+  <use href="#bottle" transform="translate(250 209) scale(0.92)"/>
+  <rect x="688" y="195" width="430" height="143" rx="11" fill="url(#checker)"/>
+  <use href="#bottle" transform="translate(853 209) scale(0.92)"/>
+  <text x="81" y="371" font-size="23" font-weight="650" fill="#141b2c">Upload your image</text>
+  <text x="689" y="371" font-size="23" font-weight="650" fill="#fffdf8">Compare and download</text>
+  <circle cx="597" cy="267" r="27" fill="#ff775b"/>
+  <path d="M585 267h24m-9-9 9 9-9 9" fill="none" stroke="#141b2c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">Remove a background</title>
+  <desc id="desc">Illustrated comparison of the same bottle on its original backdrop and on a transparency checkerboard.</desc>
+  <defs><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#a99d8a" stroke-opacity=".16"/></pattern><clipPath id="panel"><rect width="1200" height="334" rx="32"/></clipPath><pattern id="checker" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#f8f7f4"/><path d="M0 0h14v14H0zM14 14h14v14H14z" fill="#d9dbe4"/></pattern><g id="bottle">
+    <path d="M24 38c0-10 3-15 15-22v-7h30v7c12 7 15 12 15 22v66c0 12-8 20-20 20H44c-12 0-20-8-20-20Z" fill="#6b5cda" stroke="#3c3376" stroke-width="2"/>
+    <path d="M25 49h58v50H25z" fill="#f7edd9"/>
+    <path d="M35 71h38m-31 9h24" stroke="#564bc1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 36c0-5 3-8 8-11m-8 76v5" fill="none" stroke="#c6bdfb" stroke-width="3" stroke-linecap="round"/>
+    <rect x="36" y="0" width="36" height="19" rx="4" fill="#202339"/>
+    <path d="M43 4v10m7-10v10m7-10v10m7-10v10" stroke="#5d6386" stroke-width="1.6"/>
+  </g></defs>
+  <rect x="0" y="0" width="1200" height="334" rx="32" fill="#f4f0e7"/><rect x="0" y="0" width="1200" height="334" rx="32" fill="url(#grid)"/>
+  <text x="57" y="61" font-size="18" font-weight="700" fill="#52517c" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">01  /  BACKGROUND REMOVAL</text>
+  <rect x="57" y="75" width="44" height="4" rx="2" fill="#ff775b"/>
+  <text x="54" y="137" font-size="50" font-weight="790" fill="#141b2c" letter-spacing="-1.8">Isolate the</text>
+  <text x="54" y="189" font-size="50" font-weight="790" fill="#141b2c" letter-spacing="-1.8">subject</text>
+  <text x="58" y="227" font-size="24" font-weight="480" fill="#3b4555">Preview the cutout on a checkerboard</text>
+  <text x="58" y="259" font-size="24" font-weight="480" fill="#3b4555">or a custom color.</text>
+  <rect x="57" y="282" width="179" height="35" rx="17" fill="#64d0bd"/>
+  <text x="146.5" y="305" font-size="16" font-weight="740" fill="#141b2c" text-anchor="middle">TRANSPARENT PNG</text>
+  <rect x="593" y="26" width="574" height="282" rx="23" fill="#fffdf8" stroke="#e3ded5" stroke-width="2"/>
+  <text x="618" y="58" font-size="16" font-weight="700" fill="#526077" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">BEFORE</text>
+  <text x="898" y="58" font-size="16" font-weight="700" fill="#526077" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="2.3">AFTER</text>
+  <rect x="617" y="76" width="252" height="205" rx="12" fill="#e9c49d"/>
+  <rect x="889" y="76" width="252" height="205" rx="12" fill="url(#checker)"/>
+  <path d="M617 193h252v76a12 12 0 0 1-12 12H629a12 12 0 0 1-12-12Z" fill="#d7a580"/>
+  <circle cx="805" cy="135" r="37" fill="#fae2ba"/>
+  <ellipse cx="745" cy="250" rx="63" ry="8" fill="#8c634d" opacity=".28"/>
+  <use href="#bottle" transform="translate(681 101) scale(1.2)"/>
+  <use href="#bottle" transform="translate(953 101) scale(1.2)"/>
+  <path d="M903 107V91h16m192 0h16v16m0 143v16h-16m-192 0h-16v-16" fill="none" stroke="#665bd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="879" cy="176" r="25" fill="#ff775b"/>
+  <path d="M869 176h20m-7-7 7 7-7 7" fill="none" stroke="#141b2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
